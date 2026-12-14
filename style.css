@@ -1,0 +1,54 @@
+/* Colors used everywhere */
+:root { --ink: #101418; --soft: #4a5560; --yellow: #ffd84a; --grey: #f4f6f8; --line: #e3e7eb; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Manrope, Arial, sans-serif; color: var(--ink); background: #fff; line-height: 1.6; }
+h1, h2, h3 { line-height: 1.1; margin: 0 0 12px; }
+h1 { font-size: clamp(40px, 6vw, 64px); }
+h2 { font-size: clamp(26px, 3.5vw, 36px); margin-bottom: 24px; }
+h3 { font-size: 19px; }
+
+/* Top menu */
+nav { position: sticky; top: 0; background: #fff; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; padding: 14px 5vw; border-bottom: 1px solid var(--line); z-index: 10; }
+nav b { margin-right: auto; }
+nav .links a { margin-left: 18px; color: var(--soft); text-decoration: none; font-weight: 600; }
+nav .links a:hover { color: var(--ink); }
+
+/* Sections */
+header, section, footer { padding: 64px 5vw; }
+.grey { background: var(--grey); }
+.space { margin-top: 48px; }
+
+/* Intro */
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.role { font-size: 22px; font-weight: 700; color: #3d5a73; }
+.facts { font-weight: 600; color: var(--soft); }
+.btn { display: inline-block; padding: 10px 20px; margin: 8px 8px 0 0; border: 2px solid var(--ink); border-radius: 10px; color: var(--ink); text-decoration: none; font-weight: 700; }
+.btn.dark { background: var(--ink); color: #fff; }
+
+/* Yellow impact box */
+.impact { background: var(--yellow); border-radius: 18px; padding: 28px; }
+.bar { display: grid; grid-template-columns: 1fr auto; margin-bottom: 14px; font-size: 14px; font-weight: 600; }
+.bar b { font-size: 20px; }
+.bar i { grid-column: 1 / -1; height: 10px; background: var(--ink); border-radius: 99px; margin-top: 4px; }
+
+/* Cards */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+.card ul, .job ul { color: var(--soft); padding-left: 20px; }
+.tags { color: #3d5a73; font-weight: 700; font-size: 14px; }
+
+/* Experience */
+.job { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 24px 0; border-top: 1px solid var(--line); }
+.when { color: var(--soft); font-weight: 600; margin: 0; }
+
+/* Contact */
+footer { background: var(--ink); color: #eef1f4; }
+.mail { display: inline-block; font-size: 26px; font-weight: 800; color: var(--yellow); margin: 8px 0 24px; }
+
+/* Phones */
+@media (max-width: 800px) {
+  .hero, .job { grid-template-columns: 1fr; }
+  nav .links a { margin-left: 0; margin-right: 14px; }
+}
